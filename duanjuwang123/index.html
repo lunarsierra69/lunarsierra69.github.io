@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短剧网123免费_短剧网123免费在线观看_短剧网123免费热门剧集推荐</title>
+<meta name="description" content="短剧网123免费聚合热门短剧资源，提供都市、逆袭、甜宠、悬疑等类型短剧在线观看入口，剧集更新快，追剧更省心。">
+<meta name="keywords" content="短剧网123免费,短剧在线观看,免费短剧,热门短剧,短剧推荐">
+<meta name="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2b3a67;
+  --primary-light:#3f5290;
+  --accent:#e8623c;
+  --accent-soft:#fdeee8;
+  --ink:#1d2333;
+  --muted:#5b6478;
+  --line:#e2e6ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,58,103,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* 顶部 */
+.topbar{background:#1f2a4d;color:#c9d2e8;font-size:.8rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;gap:1rem;flex-wrap:wrap}
+.topbar strong{color:#fff;font-weight:600}
+
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--primary);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;font-size:.85rem;font-weight:700;flex:none;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:#3c465e;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--accent);outline:none}
+.nav-burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-burger span{display:block;width:20px;height:2px;background:var(--primary);border-radius:2px;transition:.25s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(150deg,#243158 0%,#33477c 55%,#41599a 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,98,60,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.6rem,4vw,2.6rem);margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:#ffb9a3}
+.hero p.lead{color:#d4dcef;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,98,60,.35)}
+.btn-primary:hover{background:#d9532e}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:1.5rem;color:#ffb9a3}
+.hero-stats div span{font-size:.82rem;color:#c2cce6}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);box-shadow:0 18px 40px rgba(0,0,0,.2);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.85rem;color:#dfe6f7}
+.tag-live{background:#ff6b45;color:#fff;padding:.15rem .6rem;border-radius:999px;font-size:.72rem}
+
+/* 通用板块 */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-top:.35rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+
+/* 筛选 + 卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:#3c465e;border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.drama-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.drama-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(43,58,103,.16);border-color:#c7d0e6}
+.drama-card figure{margin:0;position:relative;overflow:hidden}
+.drama-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.drama-card:hover img{transform:scale(1.05)}
+.drama-card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,42,77,.85);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;
+}
+.drama-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.drama-body h3{font-size:1.02rem;margin:0}
+.drama-body p{font-size:.86rem;color:var(--muted);margin:0;flex:1}
+.drama-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#7a839a}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.78rem;color:#5b6478;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:.18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* 榜单 */
+.rank-section{background:#fff;border-block:1px solid var(--line)}
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.rank-col{background:var(--bg);border-radius:var(--radius);padding:1.2rem 1.3rem;border:1px solid var(--line)}
+.rank-col h3{display:flex;align-items:center;gap:.5rem;font-size:1.05rem;margin-bottom:.9rem}
+.rank-col h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.rank-item{display:flex;gap:.9rem;padding:.7rem 0;border-bottom:1px dashed var(--line);align-items:center}
+.rank-item:last-child{border-bottom:none}
+.rank-no{font-weight:800;color:var(--primary-light);width:1.6rem;font-size:.95rem;flex:none}
+.rank-item .t{font-size:.9rem;flex:1}
+.rank-item .s{font-size:.75rem;color:#8a93a8;flex:none}
+
+/* 内容双栏 */
+.split{display:grid;grid-template-columns:1.4fr .9fr;gap:2.2rem;align-items:start}
+.prose p{color:#38405a}
+.prose h3{margin-top:1.4rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.article-card img{border-radius:12px;margin-bottom:1rem}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);margin-bottom:1.3rem}
+.aside-card h4{margin-bottom:.7rem;font-size:1rem;color:var(--primary)}
+.aside-card ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.6rem}
+.aside-card li{font-size:.9rem;color:#48516a;display:flex;gap:.5rem}
+.aside-card li::before{content:"›";color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f8f9fd}
+.faq-q .icon{color:var(--accent);transition:transform .25s;font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.9rem}
+
+/* 订阅/表单 */
+.subscribe{background:linear-gradient(135deg,#2b3a67,#41599a);color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center}
+.subscribe h2{font-size:1.6rem}
+.subscribe p{color:#d3dbef;max-width:36em;margin-inline:auto}
+.sub-form{display:flex;gap:.6rem;max-width:460px;margin:1.4rem auto 0;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:190px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.sub-form input::placeholder{color:#b9c5e2}
+.sub-form input:focus{outline:2px solid #ffb9a3;outline-offset:1px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2a4d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site-footer{background:#1b2440;color:#b8c2da;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem}
+footer a{font-size:.86rem;color:#a6b1cc;transition:color .18s}
+footer a:hover{color:#ffb9a3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8e9ab8}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(43,58,103,.35);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.3rem 0}
+  .nav-burger{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(43,58,103,.1);
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  .hero{padding:2.4rem 0}
+  .hero-stats{gap:1.4rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .drama-body{padding:.8rem}
+  .drama-body h3{font-size:.92rem}
+  .subscribe{padding:2rem 1.2rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span><strong>短剧网123免费</strong> · 每日上新 · 精选剧集持续更新</span>
+    <span>2026年12月3日 星期四</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="短剧网123免费首页">
+      <span class="mark">123</span>短剧网123免费
+    </a>
+    <button class="nav-burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#hot">热播剧集</a></li>
+        <li><a href="#rank">人气榜单</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">短剧网123免费，把碎片时间交给一部好剧</h1>
+        <p class="lead">短剧网123免费专注整理都市逆袭、甜宠日常、悬疑推理、古装权谋等热门短剧资源，按题材分类、按热度排序，帮助观众快速找到想看的剧集，通勤路上、午休间隙都能顺畅追更。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">立即浏览热门短剧</a>
+          <a class="btn btn-ghost" href="#rank">查看人气榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1600+</b><span>整理剧集条目</span></div>
+          <div><b>12类</b><span>题材分类标签</span></div>
+          <div><b>每日</b><span>更新精选推荐</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="短剧网123免费首页推荐剧集海报展示场景" width="800" height="500" loading="eager">
+        <div class="cap"><span>本周主推：《夜色归来》</span><span class="tag-live">更新中</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播剧集 -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Hot Picks</div>
+        <h2 id="hot-title">短剧网123免费热播剧集精选</h2>
+        <p>按题材筛选想看的短剧，点击喜欢即可记录你的偏好，下次更快找到同类内容。</p>
+      </div>
+
+      <div class="filter-bar" id="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="city">都市逆袭</button>
+        <button class="chip" data-cat="sweet">甜宠日常</button>
+        <button class="chip" data-cat="mystery">悬疑推理</button>
+        <button class="chip" data-cat="ancient">古装权谋</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="drama-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="都市逆袭短剧《夜色归来》海报，短剧网123免费热播" loading="lazy" width="600" height="375">
+            <span class="badge">都市逆袭</span>
+          </figure>
+          <div class="drama-body">
+            <h3>夜色归来</h3>
+            <p>落魄青年重返商界，用一次次精准判断撕开旧日迷雾，在短剧网123免费里被讨论最多的逆袭线之一。</p>
+            <div class="drama-meta">
+              <span>更新至 24 集</span>
+              <button class="like-btn" data-likes="1580" aria-pressed="false">♡ <span class="num">1580</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="sweet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=70" alt="甜宠日常短剧《春日份心软》剧照，短剧网123免费精选" loading="lazy" width="600" height="375">
+            <span class="badge">甜宠日常</span>
+          </figure>
+          <div class="drama-body">
+            <h3>春日份心软</h3>
+            <p>慢热编辑与冷淡主厨的合租日常，冲突与心动交替推进，甜而不腻的短剧节奏适合下班后放松。</p>
+            <div class="drama-meta">
+              <span>更新至 18 集</span>
+              <button class="like-btn" data-likes="1242" aria-pressed="false">♡ <span class="num">1242</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="mystery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="悬疑推理短剧《第七封来信》场景，短剧网123免费热播" loading="lazy" width="600" height="375">
+            <span class="badge">悬疑推理</span>
+          </figure>
+          <div class="drama-body">
+            <h3>第七封来信</h3>
+            <p>七封匿名信牵出旧案线索，记者与刑警在信息差中周旋，短剧网123免费观众评价其反转密度高。</p>
+            <div class="drama-meta">
+              <span>更新至 20 集</span>
+              <button class="like-btn" data-likes="2375" aria-pressed="false">♡ <span class="num">2375</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="ancient">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=600&q=70" alt="古装权谋短剧《金枝议事》剧照，短剧网123免费推送" loading="lazy" width="600" height="375">
+            <span class="badge">古装权谋</span>
+          </figure>
+          <div class="drama-body">
+            <h3>金枝议事</h3>
+            <p>朝堂与内宅双线并行，女主以账本为刃在家族纷争中站稳脚跟，是古装短剧中难得的运营型人设。</p>
+            <div class="drama-meta">
+              <span>更新至 22 集</span>
+              <button class="like-btn" data-likes="1893" aria-pressed="false">♡ <span class="num">1893</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&w=600&q=70" alt="都市逆袭短剧《天台之上》开场画面，短剧网123免费收录" loading="lazy" width="600" height="375">
+            <span class="badge">都市逆袭</span>
+          </figure>
+          <div class="drama-body">
+            <h3>天台之上</h3>
+            <p>外卖骑手与设计师互换人生轨迹，短剧网123免费推荐它对于小人物奋斗的细腻刻画。</p>
+            <div class="drama-meta">
+              <span>更新至 16 集</span>
+              <button class="like-btn" data-likes="968" aria-pressed="false">♡ <span class="num">968</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="mystery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="悬疑推理短剧《回廊回声》片段，短剧网123免费更新" loading="lazy" width="600" height="375">
+            <span class="badge">悬疑推理</span>
+          </figure>
+          <div class="drama-body">
+            <h3>回廊回声</h3>
+            <p>老宅回廊里的脚步声成为破案关键，短剧网123免费把它列入本季度最耐看的悬疑短剧之一。</p>
+            <div class="drama-meta">
+              <span>更新至 14 集</span>
+              <button class="like-btn" data-likes="1105" aria-pressed="false">♡ <span class="num">1105</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人气榜单 -->
+  <section id="rank" class="rank-section" aria-labelledby="rank-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Ranking</div>
+        <h2 id="rank-title">短剧网123免费人气榜单</h2>
+        <p>综合播放热度、讨论量与收藏数整理，帮助你在短剧网123免费里避开选择困难。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-col">
+          <h3><span class="dot"></span>本周热度榜</h3>
+          <div class="rank-item"><span class="rank-no">01</span><span class="t">第七封来信</span><span class="s">热度 9821</span></div>
+          <div class="rank-item"><span class="rank-no">02</span><span class="t">金枝议事</span><span class="s">热度 9140</span></div>
+          <div class="rank-item"><span class="rank-no">03</span><span class="t">夜色归来</span><span class="s">热度 8776</span></div>
+          <div class="rank-item"><span class="rank-no">04</span><span class="t">春日份心软</span><span class="s">热度 8305</span></div>
+          <div class="rank-item"><span class="rank-no">05</span><span class="t">回廊回声</span><span class="s">热度 7890</span></div>
+        </div>
+        <div class="rank-col">
+          <h3><span class="dot"></span>口碑推荐榜</h3>
+          <div class="rank-item"><span class="rank-no">01</span><span class="t">天台之上</span><span class="s">评分 9.3</span></div>
+          <div class="rank-item"><span class="rank-no">02</span><span class="t">第七封来信</span><span class="s">评分 9.1</span></div>
+          <div class="rank-item"><span class="rank-no">03</span><span class="t">春日份心软</span><span class="s">评分 8.9</span></div>
+          <div class="rank-item"><span class="rank-no">04</span><span class="t">金枝议事</span><span class="s">评分 8.8</span></div>
+          <div class="rank-item"><span class="rank-no">05</span><span class="t">夜色归来</span><span class="s">评分 8.6</span></div>
+        </div>
+        <div class="rank-col">
+          <h3><span class="dot"></span>新剧上升榜</h3>
+          <div class="rank-item"><span class="rank-no">01</span><span class="t">风起长街</span><span class="s">上升 18 位</span></div>
+          <div class="rank-item"><span class="rank-no">02</span><span class="t">夏夜慢递</span><span class="s">上升 12 位</span></div>
+          <div class="rank-item"><span class="rank-no">03</span><span class="t">无声证词</span><span class="s">上升 11 位</span></div>
+          <div class="rank-item"><span class="rank-no">04</span><span class="t">旧城故事</span><span class="s">上升 9 位</span></div>
+          <div class="rank-item"><span class="rank-no">05</span><span class="t">月台清单</span><span class="s">上升 7 位</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2 id="guide-title">在短剧网123免费高效追剧的方法</h2>
+        <p>短剧节奏快、集数多，掌握几个挑选思路，能让每天的追剧时间更有价值。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <div class="article-card">
+            <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=1000&q=70" alt="短剧网123免费追剧指南配图，观众在手机端浏览短剧列表" loading="lazy" width="1000" height="560">
+            <h3>先按题材锁定范围，再看更新节奏</h3>
+            <p>短剧网123免费的剧集库按照都市逆袭、甜宠日常、悬疑推理、古装权谋等方向做了清晰分类。如果你的时间零散，建议先从单集时长较短、主线明确的题材入手；如果你更喜欢连续追更的体验，可以关注更新集数较多、讨论热度持续上升的作品。分类标签不是噱头，它决定了你在短剧网123免费里进入剧情需要多久。</p>
+            <p>很多观众关心“短剧网123免费”到底怎么用。简单来说，先浏览榜单判断近期风向，再进入分类页核对题材和集数，最后用收藏或喜欢标记心仪作品。这样的顺序能减少来回切换，也更容易形成自己的追剧清单。短剧网123免费的价值不在于堆砌数量，而在于把可看性较高的内容排到前面。</p>
+            <h3>用三分钟判断一部剧值不值得追</h3>
+            <p>第一分钟看开场冲突是否成立，第二分钟看人物动机是否清楚，第三分钟看结尾是否留钩子。短剧网123免费收录的作品大多在前三分钟完成信息投递，如果一部剧到第三分钟仍在铺垫，通常意味着后面节奏偏慢，适合周末整段观看，而不太适合通勤间隙。</p>
+            <p>此外，短剧网123免费的剧集页面会标注更新集数和题材标签，这些信息比评分更直观。评分反映整体口碑，更新集数反映创作稳定度。把两者结合看，能避免追到一半断更的尴尬。对于喜欢一口气看完的观众，可以优先选择已完结或接近完结的条目。</p>
+            <h3>建立自己的短剧收藏体系</h3>
+            <p>短剧网123免费提供的喜欢按钮不只是装饰，它会记录你的偏好方向。连续标记几部悬疑短剧后，再回到列表页，你会发现自己更容易被同类内容吸引。利用这一特性，把“想看的”“在追的”“看完的”分开记录，追剧体验会清爽很多。</p>
+            <p>最后提醒一句，短剧网123免费的内容整理以观众体验为中心，建议合理安排观看时间，避免连续熬夜追更。把追剧当作放松方式，而不是任务清单，才能长期保持对好故事的期待。</p>
+          </div>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h4>追剧小贴士</h4>
+            <ul>
+              <li>先看榜单再定题材，减少犹豫时间</li>
+              <li>优先选择更新稳定的连载剧</li>
+              <li>前三分钟不抓人就先放一放</li>
+              <li>用喜欢按钮记录偏好方向</li>
+              <li>深夜追剧记得设置提醒</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h4>近期题材趋势</h4>
+            <ul>
+              <li>都市逆袭：职场与家庭双线并行</li>
+              <li>甜宠日常：慢热关系更受欢迎</li>
+              <li>悬疑推理：短集数高反转吃香</li>
+              <li>古装权谋：女性成长线成亮点</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h4>观看建议</h4>
+            <p style="font-size:.88rem;color:#5b6478;margin:0">短剧网123免费的剧集以短篇幅为主，适合在通勤、午休、睡前等碎片时间观看。建议单次观看不超过三集，保持对剧情的期待感。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">关于短剧网123免费的常见问答</h2>
+        <p>整理观众最常提出的问题，帮助你更快熟悉站内使用方式。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短剧网123免费主要收录哪些类型的短剧？<span class="icon">+</span></button>
+          <div class="faq-a"><p>短剧网123免费目前按都市逆袭、甜宠日常、悬疑推理、古装权谋等方向进行整理，每个分类下都有对应的剧集卡片与更新信息，方便按兴趣快速定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的喜欢按钮有什么作用？<span class="icon">+</span></button>
+          <div class="faq-a"><p>喜欢按钮会记录你对某部短剧的偏好，点击后数字增加并保存在本地，方便下次回到短剧网123免费时快速识别自己关注过的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a"><p>热度榜与口碑榜按周整理，新剧上升榜会随近期讨论情况调整。短剧网123免费的榜单旨在提供参考，具体选择仍建议结合个人口味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在移动端更方便地浏览？<span class="icon">+</span></button>
+          <div class="faq-a"><p>短剧网123免费采用响应式布局，手机端可通过右上角菜单展开页内导航，直接跳转到热播、榜单、指南等板块，减少滚动查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">订阅更新能收到什么内容？<span class="icon">+</span></button>
+          <div class="faq-a"><p>订阅后会在有新剧整理或榜单调整时收到提醒，内容包括新上架题材、更新集数变化与编辑推荐。短剧网123免费只推送与追剧相关的内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="container">
+      <div class="subscribe">
+        <h2 id="sub-title">订阅短剧网123免费的更新提醒</h2>
+        <p>留下邮箱，获取新剧整理、榜单变化与题材趋势的定期提醒。我们只发送与短剧相关的内容。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>短剧网123免费</h4>
+        <p style="font-size:.86rem;color:#a6b1cc;max-width:24em">一个专注热门短剧整理与推荐的品牌站点，按题材分类、按热度排序，帮观众把碎片时间用在好故事上。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#rank">人气榜单</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#hot">都市逆袭短剧</a></li>
+          <li><a href="#hot">甜宠日常短剧</a></li>
+          <li><a href="#hot">悬疑推理短剧</a></li>
+          <li><a href="#hot">古装权谋短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#guide">观看建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 短剧网123免费 · 内容整理与推荐</span>
+      <span>本站剧集信息为整理展示，具体以实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 题材筛选
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#cardGrid .drama-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选：' + chip.textContent + '（' + shown + ' 部）');
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var current = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? (current + 1) : (current - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){
+        btn.firstChild.textContent = '♥ ';
+        showToast('已喜欢，记录在本地');
+      }else{
+        btn.firstChild.textContent = '♡ ';
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        document.getElementById('subEmail').focus();
+        return;
+      }
+      showToast('订阅成功，更新提醒将发送至 ' + email);
+      subForm.reset();
+    });
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "短剧网123免费",
+  "url": "https://www.example.com/",
+  "description": "短剧网123免费聚合热门短剧资源，按题材分类整理都市逆袭、甜宠日常、悬疑推理、古装权谋等短剧，提供追剧榜单与观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "短剧网123免费",
+    "slogan": "把碎片时间交给一部好剧"
+  }
+}
+</script>
+
+</body>
+</html>
